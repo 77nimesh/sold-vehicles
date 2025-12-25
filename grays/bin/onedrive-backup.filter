@@ -1,0 +1,5 @@
++ pi5_grays_full_*.dump
++ pi5_grays_schema_*.sql.gz
++ backup_*.log
++ *.log
+- *
